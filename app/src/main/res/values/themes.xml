@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base app theme.
+        windowBackground is white here so the tiny window-draw frame
+        before Compose renders is white (not the jarring black seen before).
+        Compose's DoneSetTheme overrides the actual UI color in-app.
+    -->
+    <style name="Theme.DoneSet" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!--
+        Splash screen theme (core-splashscreen library, backward-compat to API 26).
+        - windowSplashScreenBackground: Electric Indigo — matches the icon background
+          so the icon "floats" seamlessly instead of appearing on a mismatched colour.
+        - windowSplashScreenAnimatedIcon: the foreground checkmark vector.
+        - postSplashScreenTheme: transitions to Theme.DoneSet after the splash completes.
+    -->
+    <style name="Theme.DoneSet.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#121212</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.DoneSet</item>
+    </style>
+</resources>

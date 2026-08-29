@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon foreground layer — 108×108dp canvas.
+    Safe zone: central 72×72dp (18dp inset on each side).
+
+    Design: A single bold white checkmark centered in the safe zone.
+    - Left leg:  from (30, 56) down to (46, 74)
+    - Right leg: from (46, 74) up to  (78, 34)
+    - strokeWidth: 9dp (heavy, confident)
+    - strokeLineCap: round (soft, friendly)
+    - strokeLineJoin: round
+
+    This is a policy-safe, unique, flat icon. No text, no trademarked
+    symbols, no complex gradients — just a bold white checkmark on the
+    Electric Indigo background provided by ic_launcher_background.xml.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bold white checkmark — centered in the 72dp safe zone -->
+    <path
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 30,56 L 46,74 L 78,34" />
+
+</vector>
